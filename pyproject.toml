@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tokenmaxxing"
+version = "0.1.0"
+description = "Render Claude Code usage posters from your local transcripts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Antoni Elkenbracht" }]
+keywords = ["claude", "claude-code", "visualization", "matplotlib", "poster"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://github.com/iatnon/tokenmaxxing"
+Issues = "https://github.com/iatnon/tokenmaxxing/issues"
+
+[project.scripts]
+tokenmaxxing = "tokenmaxxing.heatmap:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tokenmaxxing"]
