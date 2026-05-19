@@ -1,5 +1,5 @@
 """
-tokenmaxxing — render Claude Code usage posters from local transcripts.
+tokenmaxxing by enqualia.io — render Claude Code usage posters from local transcripts.
 
 Reads JSONL files under ~/.claude/projects/**/*.jsonl and emits dark glassy
 PNG posters showing per-day activity at 5-minute resolution.
@@ -343,7 +343,7 @@ def _glass_chip(panel_ax, x_left: float, y: float, width: float, height: float,
                       family="DejaVu Sans", zorder=6, va="center", ha="right")
 
 
-DEFAULT_WATERMARK = "tokenmaxxing"
+DEFAULT_WATERMARK = "tokenmaxxing by enqualia.io"
 _WATERMARK_TEXT = DEFAULT_WATERMARK
 
 

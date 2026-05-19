@@ -1,4 +1,4 @@
-# tokenmaxxing
+# tokenmaxxing by [enqualia.io](https://enqualia.io)
 
 Render dark, glassy posters of your Claude Code usage from local transcript files. 100% offline — nothing leaves your machine.
 

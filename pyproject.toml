@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "tokenmaxxing"
 version = "0.1.0"
-description = "Render Claude Code usage posters from your local transcripts."
+description = "tokenmaxxing by enqualia.io — render Claude Code usage posters from your local transcripts."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

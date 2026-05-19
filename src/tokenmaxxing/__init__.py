@@ -1,4 +1,4 @@
-"""tokenmaxxing — Claude Code usage posters."""
+"""tokenmaxxing by enqualia.io — Claude Code usage posters."""
 from .heatmap import main, set_watermark, DEFAULT_WATERMARK
 
 __version__ = "0.1.0"
